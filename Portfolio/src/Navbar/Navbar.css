@@ -1,0 +1,137 @@
+.custom-navbar {
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #0b0f14,
+    #134e4a
+  );
+  background-size: 200% 200%;
+  animation: gradientMove 8s ease infinite;
+
+  padding: 15px 25px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  border-bottom: 1px solid #2dd4bf;
+  box-shadow: 0 4px 20px rgba(45, 212, 191, 0.15);
+
+  transition: all 0.4s ease;
+}
+
+/* Animated Gradient */
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Portfolio Logo */
+
+.custom-navbar .navbar-brand {
+  color: #2dd4bf;
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.custom-navbar .navbar-brand:hover {
+  color: #5eead4;
+  text-shadow: 0 0 15px #2dd4bf;
+  transform: scale(1.05);
+}
+
+/* Navigation Links */
+
+.custom-navbar .navbar-nav {
+  gap: 20px;
+}
+
+.custom-navbar .nav-link {
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+
+.custom-navbar .nav-link:hover {
+  color: #2dd4bf;
+  transform: translateY(-3px);
+  text-shadow: 0 0 10px #2dd4bf;
+}
+
+/* Animated Underline */
+
+.custom-navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+
+  background: linear-gradient(
+    90deg,
+    #2dd4bf,
+    #06b6d4
+  );
+
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+.custom-navbar .nav-link:hover::after {
+  width: 100%;
+}
+
+/* Mobile Menu */
+
+.custom-navbar .navbar-toggler {
+  border: 1px solid #2dd4bf;
+  box-shadow: none;
+  transition: all 0.3s ease;
+}
+
+.custom-navbar .navbar-toggler:hover {
+  box-shadow: 0 0 12px #2dd4bf;
+}
+
+.custom-navbar .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* Smooth Scrolling */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Responsive Design */
+
+@media (max-width: 991px) {
+  .custom-navbar {
+    padding: 12px 15px;
+  }
+
+  .custom-navbar .navbar-nav {
+    gap: 5px;
+    padding-top: 15px;
+  }
+
+  .custom-navbar .nav-link {
+    padding: 10px 0;
+  }
+}
